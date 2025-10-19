@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Customer Form</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="customer form.css">
+</head>
+<body>
+
+  <div class="back-button-container">
+    <a href="javascript:window.history.back();" class="button">Go Back</a>
+  </div>
+  <h2 id="page-title">Customer Input Form</h2>
+
+  <form id="customer-info" method="post" action="insert.php">
+  <!-- Name fields -->
+  <label>First Name: <input type="text" name="first_name" required></label><br>
+  <label>Last Name: <input type="text" name="last_name" required></label><br>
+
+  <!-- Country and State selection -->
+  <div class="form-group">
+    <label>Country:</label>
+    <select id="country" name="country" required>
+	  <option value=""></option>
+	</select>
+  </div>
+  <br>
+
+  <div class="form-group">
+    <label>State/Region:</label>
+    <select id="state" name="state" required autocomplete="off">
+      <option value=""></option>
+	</select>
+  </div>
+  <br>
+
+  <!-- Address fields -->
+  <label>Address: <input type="text" name="address" required></label><br>
+  <label>City: <input type="text" name="city" required></label><br>
+  <label>ZIP Code: <input type="text" name="zip_code" required></label><br>
+
+  <!-- Phone fields -->
+  <label>Phone: <input type="text" name="phone" required></label><br>
+  <label>Phone Type:
+    <select name="phone_type" required>
+      <option value="">Select</option>
+      <option value="home">Home</option>
+      <option value="work">Work</option>
+    </select>
+  </label><br>
+
+  <button type="submit">Submit</button>
+  <button type="reset" id="resetBtn">Reset</button>
+</form>
+<script src="customer form.js"></script>
+</body>
+</html>
